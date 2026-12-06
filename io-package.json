@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "shoppingroute",
-    "version": "0.6.3",
+    "version": "0.6.4",
     "titleLang": {
       "en": "ShoppingRoute",
       "de": "ShoppingRoute",
@@ -65,6 +65,19 @@
     "icon": "shoppingroute.png",
     "tier": 3,
     "news": {
+      "0.6.4": {
+        "en": "Maintenance release: updated build and test dependencies. No changes to shopping-list behavior.",
+        "de": "Wartungsversion: Build- und Testabhängigkeiten aktualisiert. Keine Änderung am Verhalten der Einkaufslisten.",
+        "ru": "Технический выпуск: обновлены зависимости сборки и тестирования. Поведение списков покупок не изменилось.",
+        "pt": "Versão de manutenção: atualizadas as dependências de compilação e testes. Sem alterações no comportamento das listas de compras.",
+        "nl": "Onderhoudsversie: build- en testafhankelijkheden bijgewerkt. Het gedrag van boodschappenlijsten is ongewijzigd.",
+        "fr": "Version de maintenance : mise à jour des dépendances de compilation et de test. Le comportement des listes de courses reste inchangé.",
+        "it": "Versione di manutenzione: aggiornate le dipendenze di compilazione e di test. Nessuna modifica al comportamento delle liste della spesa.",
+        "es": "Versión de mantenimiento: se actualizaron las dependencias de compilación y pruebas. Sin cambios en el comportamiento de las listas de la compra.",
+        "pl": "Wydanie konserwacyjne: zaktualizowano zależności kompilacji i testów. Działanie list zakupów pozostaje bez zmian.",
+        "uk": "Технічний випуск: оновлено залежності збірки та тестування. Поведінка списків покупок не змінилася.",
+        "zh-cn": "维护版本：更新构建和测试依赖。购物清单行为保持不变。"
+      },
       "0.6.3": {
         "en": "Fresh Alexa shopping-list views without stale browser drafts; help message for AI agents and scripts.",
         "de": "Aktuelle Alexa-Einkaufslisten ohne veraltete Browser-Entwürfe; Hilfe-Befehl für KI-Agenten und Skripte.",
@@ -142,19 +155,6 @@
         "pl": "Tymczasowa zmiana sklepu bezpośrednio na zwykłej liście Alexa przez NNWMARKT, z obsługą wielu poleceń, sprawdzaniem numerów i korektą literówek.",
         "uk": "Тимчасове перенесення товарів між магазинами у звичайному списку Alexa через NNWMARKT: кілька команд, перевірка номерів і виправлення помилок у назвах.",
         "zh-cn": "可直接在普通 Alexa 购物清单中使用 NNWMARKT 临时切换商店，支持多条命令、商品编号校验和商店名称拼写纠错。"
-      },
-      "0.5.1": {
-        "en": "Fixes catalogue saves and drag-and-drop, creates verified Alexa lists, adds shopping items directly, and shows progress for long moves. Local edits no longer restart the adapter.",
-        "de": "Behebt Katalogspeicherung und Drag & Drop, legt bestätigte Alexa-Listen an, ergänzt Artikel direkt und zeigt den Fortschritt langer Verschiebungen. Lokale Änderungen lösen keine Adapter-Neustarts mehr aus.",
-        "ru": "Исправляет сохранение каталогов и перетаскивание, создаёт проверенные списки Alexa, добавляет товары напрямую и показывает ход длительных перемещений. Локальные изменения не перезапускают адаптер.",
-        "pt": "Corrige a gravação dos catálogos e o arrastar e largar, cria listas Alexa verificadas, adiciona artigos diretamente e mostra o progresso dos movimentos longos. Alterações locais não reiniciam o adaptador.",
-        "nl": "Herstelt het opslaan van catalogi en slepen, maakt gecontroleerde Alexa-lijsten, voegt artikelen rechtstreeks toe en toont de voortgang bij langdurig verplaatsen. Lokale wijzigingen herstarten de adapter niet.",
-        "fr": "Corrige l’enregistrement des catalogues et le glisser-déposer, crée des listes Alexa vérifiées, ajoute des articles directement et affiche la progression des déplacements longs. Les modifications locales ne redémarrent plus l’adaptateur.",
-        "it": "Corregge il salvataggio dei cataloghi e il trascinamento, crea liste Alexa verificate, aggiunge articoli direttamente e mostra l’avanzamento degli spostamenti lunghi. Le modifiche locali non riavviano l’adattatore.",
-        "es": "Corrige el guardado de catálogos y el arrastrar y soltar, crea listas Alexa verificadas, añade artículos directamente y muestra el progreso de los movimientos largos. Los cambios locales no reinician el adaptador.",
-        "pl": "Naprawia zapis katalogów i przeciąganie, tworzy zweryfikowane listy Alexa, dodaje produkty bezpośrednio i pokazuje postęp długich przenosin. Lokalne zmiany nie uruchamiają adaptera ponownie.",
-        "uk": "Виправляє збереження каталогів і перетягування, створює перевірені списки Alexa, додає товари безпосередньо та показує перебіг тривалих переміщень. Локальні зміни не перезапускають адаптер.",
-        "zh-cn": "修复目录保存和拖放问题，创建经验证的 Alexa 清单，直接添加商品，并显示长时间移动的进度。本地修改不再重启适配器。"
       }
     },
     "extIcon": "https://raw.githubusercontent.com/RaviniZib/ioBroker.shoppingroute/main/admin/shoppingroute.png",
