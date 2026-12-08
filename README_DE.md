@@ -6,7 +6,7 @@
 
 **Neu in 0.6.4:** Technische Wartung der Build- und Testwerkzeuge. Das Verhalten der Einkaufslisten bleibt unverändert.
 
-**Neu in 0.6.3:** Die Einkaufslistenansicht verwendet frisch bestätigte Alexa-Daten statt veralteter Browser-Entwürfe. Bereits erledigte oder gelöschte Artikel werden nicht wieder eingeblendet; noch gültige manuelle Verschiebungen bleiben erhalten. Zusätzlich bietet ShoppingRoute für Skripte und KI-Agenten den lesenden `help`-Befehl.
+**Seit 0.6.3 verfügbar (auch in 0.6.4):** Die Einkaufslistenansicht verwendet frisch bestätigte Alexa-Daten statt veralteter Browser-Entwürfe. Bereits erledigte oder gelöschte Artikel werden nicht wieder eingeblendet; noch gültige manuelle Verschiebungen bleiben erhalten. Zusätzlich bietet ShoppingRoute für Skripte und KI-Agenten den lesenden `help`-Befehl.
 
 **Neu in 0.6.1 – schnellerer und robusterer Bring!-/Alexa-Abgleich:** Sobald der Bring!-Adapter einen bestätigten Listenstand oder Alexa eine Listenänderung meldet, wird ShoppingRoute ereignisgesteuert aktiv. Es entfällt die zusätzliche Wartezeit von bis zu 90 Sekunden im ShoppingRoute-Intervall. Eine 30-Sekunden-Rückfallprüfung, kurze Wiederholungsversuche bei laufenden Sortierungen und zeitnahe Bestätigungen bleiben aktiv. Bereits ausgeführte Schreibvorgänge werden unabhängig von zwischenzeitlich erledigten anderen Artikeln erkannt. Dadurch blockieren solche Erledigungen den nächsten Abgleich nicht mehr. Nach drei Minuten ohne Bestätigung erscheint einmalig eine Warnung im ioBroker-Log, bei Timeout ein Fehler und nach Wiederherstellung eine Entwarnung – keine Logflut.
 

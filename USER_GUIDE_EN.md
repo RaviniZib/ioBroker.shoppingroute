@@ -4,7 +4,7 @@
 
 **New in 0.6.4:** The build and test tools were updated. The user interface and shopping-list behavior are unchanged.
 
-**New in 0.6.3:** The shopping-list view uses the latest confirmed Alexa snapshot instead of outdated browser drafts. Completed or deleted items no longer reappear. Valid pending moves are matched against the fresh list; a failed refresh displays an error rather than pretending stale data is current. ShoppingRoute also provides a read-only help message for scripts and AI agents.
+**Available since 0.6.3 (included in 0.6.4):** The shopping-list view uses the latest confirmed Alexa snapshot instead of outdated browser drafts. Completed or deleted items no longer reappear. Valid pending moves are matched against the fresh list; a failed refresh displays an error rather than pretending stale data is current. ShoppingRoute also provides a read-only help message for scripts and AI agents.
 
 ### Messages for scripts and AI agents
 

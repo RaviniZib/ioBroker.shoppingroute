@@ -17,3 +17,9 @@ npm test
 ```
 
 Please include tests for changes to parsing or sorting behavior.
+
+## Release checklist
+
+- In the release PR, check that `package.json`, `io-package.json`, both READMEs and both user guides identify the same current release.
+- Update the German and English guides and changelogs in the same PR, even if the release is maintenance-only. Keep historical versions labeled as such.
+- Before creating the tag, verify the documentation on the exact commit being released. After publishing, check that the GitHub release has notes and that its guide links use the release tag.
