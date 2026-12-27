@@ -413,7 +413,8 @@ export function verifyPrefixResult(
             const replacements = current.filter(item =>
                 !plannedIds.has(String(item.id)) && String(item.value).trim() === wanted,
             );
-            if (matchingTargets.length === 1 && replacements.length === 1) continue;
+            const createdWithSameValue = plan.creates.some(create => create.value === wanted);
+            if (matchingTargets.length === 1 && replacements.length === 1 && !createdWithSameValue) continue;
         }
         return { ok: false, reason: `ID ${target.id} besitzt nicht den erwarteten Zielwert „${wanted || ''}“.` };
     }
