@@ -239,6 +239,7 @@ Please use the [ioBroker tester thread](https://forum.iobroker.net/topic/85510/t
 - Run macOS CI jobs on the official `macos-15-intel` runner to avoid hosted ARM-runner capacity cancellations, while preserving Linux, Windows and all Node.js test versions.
 - Retain the compatible TypeScript 5.9.x toolchain; TypeScript 7.1.2 cannot be used with the current `@typescript-eslint` peer dependency range.
 - No automatic clearing or re-enabling of shopping lists, synchronization journals or safety-stop settings.
+- Updated transitive dependencies to resolve all currently reported runtime (`npm audit --omit=dev`) vulnerabilities. Remaining moderate development-only `mocha`/`glob`/`minimatch` advisories require upstream-compatible fixes; no forced downgrade of `@iobroker/testing` is used.
 
 ### 0.6.4 (2026-12-06)
 - Maintenance release: update Vite to 8.4.0 and `@module-federation/vite` to 1.25.1.
