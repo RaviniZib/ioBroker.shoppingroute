@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "shoppingroute",
-    "version": "0.6.5",
+    "version": "0.6.6",
     "titleLang": {
       "en": "ShoppingRoute",
       "de": "ShoppingRoute",
@@ -65,6 +65,19 @@
     "icon": "shoppingroute.png",
     "tier": 3,
     "news": {
+      "0.6.6": {
+        "en": "Security maintenance: patched development dependencies, updated TypeScript 6 compatibility and retained all shopping-list safeguards.",
+        "de": "Sicherheitswartung: Entwicklungsabhängigkeiten bereinigt, TypeScript-6-Kompatibilität hergestellt und alle Schutzmechanismen der Einkaufslisten beibehalten.",
+        "ru": "Обновлены зависимости разработки и совместимость с TypeScript 6; защита списков покупок сохранена.",
+        "pt": "Dependências de desenvolvimento corrigidas e compatibilidade com TypeScript 6; proteções das listas mantidas.",
+        "nl": "Ontwikkelafhankelijkheden bijgewerkt, TypeScript 6 ondersteund; beveiligingen voor boodschappenlijsten behouden.",
+        "fr": "Dépendances de développement corrigées et compatibilité TypeScript 6; protections des listes préservées.",
+        "it": "Corrette le dipendenze di sviluppo e la compatibilità TypeScript 6; protezioni delle liste mantenute.",
+        "es": "Dependencias de desarrollo corregidas y compatibilidad con TypeScript 6; protecciones de listas conservadas.",
+        "pl": "Naprawiono zależności deweloperskie i zgodność z TypeScript 6; zabezpieczenia list zachowane.",
+        "uk": "Виправлено залежності розробки та сумісність із TypeScript 6; захист списків збережено.",
+        "zh-cn": "修复开发依赖并兼容 TypeScript 6，保留购物清单安全保护。"
+      },
       "0.6.5": {
         "en": "Fixes safe final verification after a unique Amazon shopping-item ID replacement. Updates compatible dependencies and macOS CI runner.",
         "de": "Behebt die sichere Endprüfung nach einem eindeutigen Wechsel der Amazon-Artikel-ID. Aktualisiert kompatible Abhängigkeiten und den macOS-CI-Runner.",
@@ -142,19 +155,6 @@
         "pl": "Opcjonalna integracja Bring!: import jednokierunkowy, dwukierunkowa synchronizacja z Alexą z weryfikacją i ochroną przed konfliktami oraz podgląd trasy Bring!. Domyślnie wyłączona; kolejności produktów w Bring! nie można zmieniać.",
         "uk": "Необов’язкова інтеграція Bring!: односторонній імпорт, двостороння синхронізація з Alexa з перевірками та захистом від конфліктів, а також перегляд маршруту Bring!. Типово вимкнена; змінювати порядок товарів у Bring! неможливо.",
         "zh-cn": "可选的 Bring! 集成：单向导入、带验证和冲突保护的 Alexa 双向同步，以及 Bring! 购物路线预览。默认关闭；无法在 Bring! 中自由调整商品顺序。"
-      },
-      "0.5.3": {
-        "en": "Adds English command aliases C/E/U/D alongside German W/F/H/R for temporary store changes, permanent assignments and item reordering. D now means Down; F replaces the former permanent D.",
-        "de": "Englische Befehle C/E/U/D ergänzen W/F/H/R für temporäre und dauerhafte Marktwechsel sowie Artikelverschiebungen. D bedeutet jetzt Runter, F ersetzt das bisherige dauerhafte D.",
-        "ru": "Добавлены английские команды C/E/U/D наряду с немецкими W/F/H/R для временной и постоянной смены магазина и изменения порядка товаров. D теперь означает «вниз», а F заменяет прежнюю постоянную команду D.",
-        "pt": "Adiciona comandos ingleses C/E/U/D aos alemães W/F/H/R para mudar de loja temporária ou permanentemente e reordenar artigos. D significa agora descer; F substitui o antigo comando D permanente.",
-        "nl": "Voegt Engelse opdrachten C/E/U/D toe naast de Duitse W/F/H/R voor tijdelijke en permanente winkelwissels en het verplaatsen van artikelen. D betekent nu omlaag; F vervangt de vroegere permanente D.",
-        "fr": "Ajoute les commandes anglaises C/E/U/D aux commandes allemandes W/F/H/R pour changer de magasin temporairement ou définitivement et réordonner les articles. D signifie désormais descendre ; F remplace l’ancien D permanent.",
-        "it": "Aggiunge i comandi inglesi C/E/U/D ai comandi tedeschi W/F/H/R per cambiare negozio temporaneamente o definitivamente e riordinare gli articoli. D ora significa giù; F sostituisce il precedente D permanente.",
-        "es": "Añade los comandos ingleses C/E/U/D a los alemanes W/F/H/R para cambios de tienda temporales o permanentes y para reordenar artículos. D ahora significa bajar; F sustituye al antiguo D permanente.",
-        "pl": "Dodaje angielskie polecenia C/E/U/D do niemieckich W/F/H/R, umożliwiając tymczasową i trwałą zmianę sklepu oraz przesuwanie produktów. D oznacza teraz przesunięcie w dół, a F zastępuje dawne trwałe D.",
-        "uk": "Додає англійські команди C/E/U/D до німецьких W/F/H/R для тимчасової та постійної зміни магазину й упорядкування товарів. D тепер означає переміщення вниз, а F замінює попередню постійну команду D.",
-        "zh-cn": "新增英语命令 C/E/U/D，与德语命令 W/F/H/R 一起用于临时或永久切换商店及调整商品顺序。D 现在表示下移，F 取代原来的永久切换命令 D。"
       }
     },
     "extIcon": "https://raw.githubusercontent.com/RaviniZib/ioBroker.shoppingroute/main/admin/shoppingroute.png",
