@@ -8,6 +8,11 @@ updates:
       default-days: 7
     open-pull-requests-limit: 15
     ignore:
+      # TypeScript 7 currently conflicts with @typescript-eslint peer dependencies.
+      # Revisit once the ESLint toolchain supports it.
+      - dependency-name: "typescript"
+        versions:
+          - ">=7.0.0"
       - dependency-name: "@types/node"
         update-types:
           - "version-update:semver-major"
