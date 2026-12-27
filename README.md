@@ -17,8 +17,10 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
 </p>
 
-> **Current version: 0.6.5 (2026-12-27).**
+> **Current version: 0.6.6 (2026-12-27).**
 > ShoppingRoute releases appear through the ioBroker **latest** repository after index refresh.
+
+**New in 0.6.6:** Security maintenance: TypeScript 6.0.3 support with its deprecation configuration corrected; development-only Mocha dependencies use tested patched `glob` and `minimatch` overrides. The complete dependency audit reports zero vulnerabilities. No Alexa/Bring! behavior or safety rules changed.
 
 **New in 0.6.5:** Safer final verification when Amazon replaces an item ID after a write. Only a unique item with the exact expected text is accepted; ambiguous matches, wrong retained IDs and unexpected deletions still trigger the safety stop. Compatible dependency and macOS CI updates are included.
 
@@ -233,6 +235,11 @@ ShoppingRoute is still young, so real-world feedback is especially valuable.
 Please use the [ioBroker tester thread](https://forum.iobroker.net/topic/85510/test-adapter-shoppingroute-v0.4.4) for general testing feedback and the [GitHub issue tracker](https://github.com/RaviniZib/ioBroker.shoppingroute/issues) for reproducible bugs or feature requests.
 
 ## Changelog
+### 0.6.6 (2026-12-27)
+- Support TypeScript 6.0.3 with explicit acknowledgement of the existing Node-style module-resolution deprecation; preserve runtime module behavior.
+- Fix the remaining transitive Mocha development dependency advisories using tested `glob` 14.0.6 and `minimatch` 11.0.28 overrides; full `npm audit` reports zero vulnerabilities.
+- Retain the existing Alexa and Bring! safety mechanisms, sorting behavior and stored user data. No production settings are reset by this release.
+
 ### 0.6.5 (2026-12-27)
 - Fix final Amazon list verification after a uniquely identifiable item-ID replacement; preserve existing safety stops for ambiguous names, incorrect values, missing items and deletions. Add three regression tests.
 - Update compatible dependencies (`@iobroker/testing` 6.3.6, `@iobroker/adapter-core` 3.5.0, `@iobroker/adapter-dev` 2.0.0, Vite 8.4.4 and `@module-federation/vite` 1.26.3).
