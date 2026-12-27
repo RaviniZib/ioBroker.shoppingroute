@@ -181,6 +181,7 @@ ShoppingRoute wird unter der **[MIT-Lizenz](LICENSE)** veröffentlicht. Frühere
 - macOS-CI auf den offiziellen `macos-15-intel`-Runner umgestellt, weil GitHub-ARM-Runner teilweise vor Testbeginn abgebrochen wurden. Linux-, Windows- und Node.js-Tests bleiben vollständig erhalten.
 - Kompatibles TypeScript 5.9.x beibehalten; TypeScript 7.1.2 widerspricht derzeit der Peer-Abhängigkeitsgrenze von `@typescript-eslint`.
 - Einkaufslisten, Synchronisationsjournale und bestehende Sicherheitsstopps werden durch das Update weder gelöscht noch eigenmächtig reaktiviert.
+- Transitive Abhängigkeiten aktualisiert: `npm audit --omit=dev` meldet keine Laufzeit-Schwachstellen mehr. Moderate Warnungen in den reinen Entwicklungswerkzeugen `mocha`/`glob`/`minimatch` bleiben bis zu einem kompatiblen Upstream-Fix; `@iobroker/testing` wird nicht zwangsweise zurückgestuft.
 
 ### 0.6.4 (06.12.2026)
 - Wartungsversion: Vite auf 8.4.0 und `@module-federation/vite` auf 1.25.1 aktualisiert.
