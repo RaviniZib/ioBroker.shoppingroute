@@ -138,7 +138,7 @@ test('delivered product group editor satisfies the ioBroker module federation co
 
     assert.equal(probe.status, 0, probe.stderr);
     assert.deepEqual(JSON.parse(probe.stdout.trim()), {
-      exports: ['get', 'init'],
+      exports: ['get', 'getLocalSharedImportMap', 'init'],
       module: ['default'],
       components: ['ProductGroupsEditor'],
     });
@@ -195,7 +195,7 @@ test('delivered walking route editor satisfies the ioBroker module federation co
 
     assert.equal(probe.status, 0, probe.stderr);
     assert.deepEqual(JSON.parse(probe.stdout.trim()), {
-      exports: ['get', 'init'],
+      exports: ['get', 'getLocalSharedImportMap', 'init'],
       module: ['default'],
       components: ['RouteEditor'],
     });

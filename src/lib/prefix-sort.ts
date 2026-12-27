@@ -398,12 +398,25 @@ export function verifyPrefixResult(
     }
     const updated = new Map(plan.updates.map(update => [update.id, update.to]));
     const keptTargets = plan.fallback ? plan.desired.slice(0, plan.rebuildFrom || 0) : plan.desired;
+    const plannedIds = new Set(plan.desired.flatMap(target => target.id ? [target.id] : []));
     for (const target of keptTargets) {
         if (!target.id) continue;
         const wanted = updated.get(target.id) || target.currentValue;
-        if (!wanted || byId.get(target.id) !== wanted) {
-            return { ok: false, reason: `ID ${target.id} besitzt nicht den erwarteten Zielwert „${wanted || ''}“.` };
+        if (wanted && byId.get(target.id) === wanted) continue;
+
+        // Amazon can replace an item ID after a successful write. Only accept an unambiguous
+        // replacement with the exact target value; never accept an unchanged ID with a wrong value.
+        if (wanted && !byId.has(target.id)) {
+            const matchingTargets = keptTargets.filter(entry =>
+                (updated.get(entry.id || '') || entry.currentValue) === wanted,
+            );
+            const replacements = current.filter(item =>
+                !plannedIds.has(String(item.id)) && String(item.value).trim() === wanted,
+            );
+            const createdWithSameValue = plan.creates.some(create => create.value === wanted);
+            if (matchingTargets.length === 1 && replacements.length === 1 && !createdWithSameValue) continue;
         }
+        return { ok: false, reason: `ID ${target.id} besitzt nicht den erwarteten Zielwert „${wanted || ''}“.` };
     }
     if (allowAdditionalExternalItems) {
         const actualCounts = new Map<string, number>();

@@ -281,3 +281,38 @@ test('known external input may add items while every own direct operation remain
     assert.deepEqual(verifyPrefixResult(settled, plan, true), { ok: true });
     assert.equal(verifyPrefixResult([item('a', '20> Bananen'), item('n', 'Tomaten'), item('b', '30> Milch'), item('external', 'Eis')], plan, true).ok, false);
 });
+
+test('direct verification accepts one exact Amazon replacement ID after a successful update', () => {
+    const list = [item('a', '20> Bananen', 4), item('b', 'Milch', 2)];
+    const desired = buildPrefixTargets(list, markets, routes, products, 'Ohne Markt', '', 1, false);
+    const plan = createPrefixSortPlan(list, desired);
+    assert.equal(plan.updates.length, 1);
+    const settled = [item('a', '20> Bananen'), item('new-b', plan.updates[0].to)];
+    assert.deepEqual(verifyPrefixResult(settled, plan), { ok: true });
+});
+
+test('direct verification rejects ambiguous replacement IDs and wrong retained IDs', () => {
+    const list = [item('a', '20> Bananen', 4), item('b', 'Milch', 2)];
+    const desired = buildPrefixTargets(list, markets, routes, products, 'Ohne Markt', '', 1, false);
+    const plan = createPrefixSortPlan(list, desired);
+    assert.equal(plan.updates.length, 1);
+    const wanted = plan.updates[0].to;
+    assert.equal(verifyPrefixResult([item('a', '20> Bananen'), item('new-b1', wanted), item('new-b2', wanted)], plan, true).ok, false);
+    assert.equal(verifyPrefixResult([item('a', '20> Bananen'), item('b', 'Milch'), item('new-b', wanted)], plan, true).ok, false);
+    assert.equal(verifyPrefixResult([item('a', '20> Bananen')], plan).ok, false);
+});
+
+test('direct verification does not count a newly created item as a replacement for another target', () => {
+    const plan = {
+        desired: [
+            { key: 'id:a', id: 'a', currentValue: '20> Milch', originalText: 'Milch' },
+            { key: 'new:b', originalText: 'Milch' },
+        ],
+        updates: [],
+        deletes: [],
+        creates: [{ key: 'new:b', originalText: 'Milch', value: '20> Milch' }],
+        fallback: false,
+        rebuildFrom: null,
+    };
+    assert.equal(verifyPrefixResult([item('new-b', '20> Milch')], plan, true).ok, false);
+});

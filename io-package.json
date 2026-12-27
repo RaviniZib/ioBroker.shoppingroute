@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "shoppingroute",
-    "version": "0.6.4",
+    "version": "0.6.5",
     "titleLang": {
       "en": "ShoppingRoute",
       "de": "ShoppingRoute",
@@ -65,6 +65,19 @@
     "icon": "shoppingroute.png",
     "tier": 3,
     "news": {
+      "0.6.5": {
+        "en": "Fixes safe final verification after a unique Amazon shopping-item ID replacement. Updates compatible dependencies and macOS CI runner.",
+        "de": "Behebt die sichere Endprüfung nach einem eindeutigen Wechsel der Amazon-Artikel-ID. Aktualisiert kompatible Abhängigkeiten und den macOS-CI-Runner.",
+        "ru": "Исправлена безопасная проверка после однозначной замены ID товара Amazon. Обновлены совместимые зависимости и macOS CI.",
+        "pt": "Corrigida a verificação segura após a substituição inequívoca do ID de um artigo Amazon. Atualizadas as dependências compatíveis e o CI macOS.",
+        "nl": "Veilige verificatie na een unieke Amazon-artikel-ID-wijziging hersteld. Compatibele afhankelijkheden en macOS CI bijgewerkt.",
+        "fr": "Correction de la vérification sécurisée après un remplacement univoque de l'identifiant d'article Amazon. Dépendances compatibles et CI macOS mis à jour.",
+        "it": "Corretta la verifica sicura dopo una sostituzione univoca dell'ID articolo Amazon. Aggiornate le dipendenze compatibili e la CI macOS.",
+        "es": "Corregida la verificación segura tras el cambio inequívoco del ID de un artículo Amazon. Actualizadas dependencias compatibles y CI de macOS.",
+        "pl": "Naprawiono bezpieczną weryfikację po jednoznacznej zmianie identyfikatora produktu Amazon. Zaktualizowano zgodne zależności i CI macOS.",
+        "uk": "Виправлено безпечну перевірку після однозначної заміни ID товару Amazon. Оновлено сумісні залежності та macOS CI.",
+        "zh-cn": "修复 Amazon 商品 ID 唯一替换后的安全验证，并更新兼容依赖及 macOS CI。"
+      },
       "0.6.4": {
         "en": "Maintenance release: updated build and test dependencies. No changes to shopping-list behavior.",
         "de": "Wartungsversion: Build- und Testabhängigkeiten aktualisiert. Keine Änderung am Verhalten der Einkaufslisten.",
@@ -142,19 +155,6 @@
         "pl": "Dodaje angielskie polecenia C/E/U/D do niemieckich W/F/H/R, umożliwiając tymczasową i trwałą zmianę sklepu oraz przesuwanie produktów. D oznacza teraz przesunięcie w dół, a F zastępuje dawne trwałe D.",
         "uk": "Додає англійські команди C/E/U/D до німецьких W/F/H/R для тимчасової та постійної зміни магазину й упорядкування товарів. D тепер означає переміщення вниз, а F замінює попередню постійну команду D.",
         "zh-cn": "新增英语命令 C/E/U/D，与德语命令 W/F/H/R 一起用于临时或永久切换商店及调整商品顺序。D 现在表示下移，F 取代原来的永久切换命令 D。"
-      },
-      "0.5.2": {
-        "en": "Adds temporary market moves directly from the standard Alexa mobile shopping list using NNWMARKET, including multiple commands, safe item-number matching, and typo-tolerant market names. No extra mobile app required.",
-        "de": "Temporäre Marktwechsel direkt in der normalen Alexa-Einkaufsliste per NNWMARKT: mehrere Befehle, sichere Artikelnummern-Zuordnung und Tippfehlerkorrektur bei Märkten. Keine zusätzliche Handy-App nötig.",
-        "ru": "Временное перемещение товаров между магазинами прямо в обычном списке Alexa с помощью NNWMARKT: несколько команд, проверка номера товара и исправление опечаток в названиях магазинов.",
-        "pt": "Permite mudar temporariamente artigos de loja na lista Alexa normal com NNWMARKT, incluindo vários comandos, validação do número do artigo e correção de erros no nome da loja.",
-        "nl": "Tijdelijke winkelwissels rechtstreeks in de gewone Alexa-boodschappenlijst via NNWMARKT, met meerdere opdrachten, veilige artikelnummers en correctie van typefouten in winkelnamen.",
-        "fr": "Déplacement temporaire d’articles entre magasins depuis la liste Alexa habituelle via NNWMARKT, avec plusieurs commandes, vérification des numéros et correction des fautes de frappe.",
-        "it": "Spostamenti temporanei tra negozi direttamente nella normale lista Alexa con NNWMARKT, più comandi, verifica dei numeri degli articoli e correzione dei refusi nei negozi.",
-        "es": "Cambios temporales de tienda desde la lista Alexa habitual mediante NNWMARKT, con varios comandos, validación de números de artículo y corrección de errores tipográficos.",
-        "pl": "Tymczasowa zmiana sklepu bezpośrednio na zwykłej liście Alexa przez NNWMARKT, z obsługą wielu poleceń, sprawdzaniem numerów i korektą literówek.",
-        "uk": "Тимчасове перенесення товарів між магазинами у звичайному списку Alexa через NNWMARKT: кілька команд, перевірка номерів і виправлення помилок у назвах.",
-        "zh-cn": "可直接在普通 Alexa 购物清单中使用 NNWMARKT 临时切换商店，支持多条命令、商品编号校验和商店名称拼写纠错。"
       }
     },
     "extIcon": "https://raw.githubusercontent.com/RaviniZib/ioBroker.shoppingroute/main/admin/shoppingroute.png",
