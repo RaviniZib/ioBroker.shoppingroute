@@ -155,7 +155,7 @@ test('delivered markets editor satisfies the ioBroker module federation contract
 
     assert.equal(probe.status, 0, probe.stderr);
     assert.deepEqual(JSON.parse(probe.stdout.trim()), {
-      exports: ['get', 'init'],
+      exports: ['get', 'getLocalSharedImportMap', 'init'],
       module: ['default'],
       components: ['MarketsEditor'],
     });
