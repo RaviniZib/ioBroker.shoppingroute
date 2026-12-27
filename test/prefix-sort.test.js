@@ -301,3 +301,18 @@ test('direct verification rejects ambiguous replacement IDs and wrong retained I
     assert.equal(verifyPrefixResult([item('a', '20> Bananen'), item('b', 'Milch'), item('new-b', wanted)], plan, true).ok, false);
     assert.equal(verifyPrefixResult([item('a', '20> Bananen')], plan).ok, false);
 });
+
+test('direct verification does not count a newly created item as a replacement for another target', () => {
+    const plan = {
+        desired: [
+            { key: 'id:a', id: 'a', currentValue: '20> Milch', originalText: 'Milch' },
+            { key: 'new:b', originalText: 'Milch' },
+        ],
+        updates: [],
+        deletes: [],
+        creates: [{ key: 'new:b', originalText: 'Milch', value: '20> Milch' }],
+        fallback: false,
+        rebuildFrom: null,
+    };
+    assert.equal(verifyPrefixResult([item('new-b', '20> Milch')], plan, true).ok, false);
+});
