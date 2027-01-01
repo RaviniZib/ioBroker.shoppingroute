@@ -429,4 +429,4 @@ Older releases: [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
 Licensed under the MIT License. See [LICENSE](LICENSE) for the complete terms.
 
-Copyright (c) 2026 RaviniZib <zib@ravini.org>
+Copyright (c) 2026-2027 RaviniZib <zib@ravini.org>
