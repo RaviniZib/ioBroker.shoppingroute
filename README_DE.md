@@ -2,7 +2,9 @@
 
 ![ShoppingRoute](admin/shoppingroute.png)
 
-**Aktuelle Version: 0.6.5 (27.12.2026).**
+**Aktuelle Version: 0.6.6 (27.12.2026).**
+
+**Neu in 0.6.6:** Sicherheitswartung: TypeScript 6.0.3 mit korrigierter Kompatibilität der bestehenden Modulauflösung. Die Entwicklungsabhängigkeiten von Mocha erhalten getestete, korrigierte Versionen von `glob` und `minimatch`. Die vollständige Abhängigkeitsprüfung meldet null Sicherheitslücken. Das Verhalten von Alexa/Bring! und sämtliche Sicherheitsregeln bleiben unverändert.
 
 **Neu in 0.6.5:** Sichere Endprüfung, wenn Amazon nach einem Schreibvorgang die Artikel-ID ersetzt. Nur ein eindeutig zuordenbarer Artikel mit exakt erwartetem Text wird akzeptiert. Mehrdeutige Zuordnungen, falsche Werte und fehlende Artikel lösen weiterhin den Sicherheitsstopp aus. Kompatible Abhängigkeiten und macOS-CI wurden aktualisiert.
 
@@ -174,6 +176,11 @@ Die Optimierung ist optional und abhängig von der eingestellten Mindestartikelz
 ShoppingRoute wird unter der **[MIT-Lizenz](LICENSE)** veröffentlicht. Frühere bereits veröffentlichte Versionen bleiben unter der jeweils damals gültigen Lizenz.
 
 ## Changelog
+
+### 0.6.6 (27.12.2026)
+- TypeScript 6.0.3 eingebunden und die veraltete, weiterhin verwendete Node-Modulauflösung ausdrücklich kompatibel konfiguriert; keine Änderung des Laufzeit-Modulverhaltens.
+- Verbleibende moderate Sicherheitsmeldungen in den Mocha-Entwicklungsabhängigkeiten mit getesteten Overrides für `glob` 14.0.6 und `minimatch` 11.0.28 behoben. Vollständiges `npm audit`: null Schwachstellen.
+- Bestehende Alexa-/Bring!-Schutzmechanismen, Sortierregeln und Benutzerdaten beibehalten; das Release setzt keine produktiven Einstellungen zurück.
 
 ### 0.6.5 (27.12.2026)
 - Amazon-Endprüfung bei eindeutig ersetzter Artikel-ID korrigiert. Sicherheitsstopps bei doppelten Namen, falschen Artikelwerten, fehlenden Einträgen und nicht bestätigten Löschungen bleiben erhalten. Drei Regressionstests ergänzt.
