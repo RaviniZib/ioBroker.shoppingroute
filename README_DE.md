@@ -362,4 +362,4 @@ ShoppingRoute wird unter der **[MIT-Lizenz](LICENSE)** veröffentlicht. Frühere
 
 Ältere Versionen: [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
-Copyright (c) 2026 RaviniZib <zib@ravini.org>
+Copyright (c) 2026-2027 RaviniZib <zib@ravini.org>
